@@ -1,0 +1,16 @@
+{
+    "plugins": [
+        "prettier-plugin-tailwindcss",
+        "prettier-plugin-organize-imports"
+    ],
+    "tailwindStylesheet": "./src/app/globals.css",
+    "tailwindFunctions": ["classNames"],
+    "arrowParens": "always",
+    "bracketSpacing": true,
+    "semi": true,
+    "useTabs": false,
+    "trailingComma": "none",
+    "singleQuote": true,
+    "endOfLine": "lf",
+    "tabWidth": 4
+}
